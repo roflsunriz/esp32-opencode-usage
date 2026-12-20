@@ -124,8 +124,8 @@ class LabelMaintenanceTest(unittest.TestCase):
         self.assertLessEqual(lock["lockfileVersion"], 1, "Dependabot's Bun updater currently supports lockfile versions up to 1")
         self.assertEqual(lock["configVersion"], 1)
         package = json.loads((root / "package.json").read_text(encoding="utf-8"))
-        self.assertEqual(package["scripts"]["deps:lock"], "npx --yes bun@1.3.14 install --lockfile-only --ignore-scripts")
-        self.assertEqual(package["engines"]["bun"], ">=1.4")
+        self.assertEqual(package["scripts"]["deps:lock"], "bun install --lockfile-only --ignore-scripts")
+        self.assertEqual(package["engines"]["bun"], ">=1.5.0")
         automation = yaml.safe_load((root / ".github/workflows/dependabot-automation.yml").read_text(encoding="utf-8"))
         self.assertEqual(automation["jobs"]["dependabot"]["with"]["autofix_command"], package["scripts"]["deps:lock"])
 

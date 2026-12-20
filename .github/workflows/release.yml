@@ -59,7 +59,7 @@ jobs:
           cp -R host release/host/
           cp -R scripts release/host/
           cp start.cmd release/host/
-          cp .bun-version package.json bun.lock requirements.txt requirements-dev.txt tsconfig.json eslint.config.js platformio.ini release/host/
+          cp .bun-version package.json bun.lock requirements.txt requirements-dev.txt tsconfig.json bunfig.toml platformio.ini release/host/
           cp -R firmware release/host/
           cp -R lib release/host/
           cp README.md how-to-update.md verification.md release/host/

@@ -1,0 +1,5 @@
+[lint]
+ignorePatterns = ["dist/", ".platformio/", "node_modules/"]
+
+[lint.rules]
+"@typescript-eslint/no-explicit-any" = "error"

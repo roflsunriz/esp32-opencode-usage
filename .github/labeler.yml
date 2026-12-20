@@ -5,7 +5,7 @@ host:
           - "package.json"
           - "bun.lock"
           - "tsconfig.json"
-          - "eslint.config.js"
+          - "bunfig.toml"
 firmware:
   - changed-files:
       - any-glob-to-any-file:

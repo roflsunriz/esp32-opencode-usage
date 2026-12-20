@@ -1,5 +1,6 @@
 # 調査知見
 
+- 2026-12-20: Bun 1.5.0は`bun lint`と`bun fmt`を標準搭載し、`@typescript-eslint/no-explicit-any`を`bunfig.toml`のネイティブ規則として実行できる。ESLint、typescript-eslint、Prettierは不要になった。TypeScript 7.1.2で、native lint・format check・型検査・build・41件のhost test・監査が成功した。
 - 現行consoleは `/console/{workspace}/go`。使用量は `GET /console/api/go/status` + `x-org-id` で取得する。asset hashや旧query IDを固定しない。
 - meterの金額はmicroCents（1 cent = 1,000,000）によるlimit換算値で請求額ではない。5h/weekは各 `resetsAt`、monthは `access.endsAt`。未使用5h枠の日時nullは0%・resetなしとして扱い、未知/欠損/errorを0%に偽装しない。
 - 認証はHttpOnly `__Host-console_session`。旧 `auth` recordは401になるため起動時に破棄し、再設定へ戻す。秘密はGit管理外 `.private/` だけに置く。公式ログイン後の `/console/workspace` はIDではなく一覧なので、`wrk_` 形式の現在URLまたは一意なリンクだけを採用する。再ログインは分離FirefoxをMozilla公式の `Marionette:Quit` で終了してプロファイルロックを残さず、ESP32へ送る前に `firmware=opencode-go-lcd` と認証のみ更新対応の `setupSchema=4` を確認する。

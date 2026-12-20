@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- TypeScriptを7.1系、Bunを1.5.0へ更新し、ESLint／PrettierをBun標準の`bun lint`／`bun fmt`へ移行した。不要になったlint・format関連パッケージを削除し、既存の`no-explicit-any`検査はBunネイティブ規則として維持した。
+
 ### Fixed
 
 - READMEでfindings.mdへの案内に置き換わっていた本文を復元し、構成・開発・検証の説明をREADMEから直接読めるようにした。移動後のREADME更新は保持した。

@@ -1,5 +1,11 @@
 # 検証
 
+## 2026-12-20: TypeScript 7.1・Bun 1.5への移行
+
+- Bun 1.5.0で`bun install --ignore-scripts`を実行し、TypeScript 7.1.2、`@types/bun` 1.5.0、更新済み`bun.lock`を生成した。ESLint、typescript-eslint、Prettierと設定ファイルを削除し、`bunfig.toml`のネイティブ`@typescript-eslint/no-explicit-any`規則へ移行した。
+- `bun run lint`、`bun run format:check`、`bun run type-check`、`bun run build`、`bun run test`（41件）、`bun run audit`（26パッケージ・脆弱性0件）が成功した。Dependabot設定の回帰テスト11件も成功した。
+- ESP32実機への書き込み、認証操作、配布物作成・公開は、今回の開発ツール移行では実施していない。
+
 ## 2026-11-10: README本文と配布情報の整備
 
 - Git履歴の移動前後と現在のREADMEを比較し、移動案内・競合マーカー・新たなコードフェンス不整合が残っていないことを確認した。復元で追加された相対リンクの参照先とアンカーを確認した。

@@ -19,7 +19,7 @@ ESP32-2432S028R（ILI9341・320×240）に、OpenCode Goの5時間・週間・�
 
 - ESP32-2432S028R（ILI9341）とデータ通信できるUSBケーブル
 - Windows PC
-- Python 3.12以降、`.bun-version` 指定のBun（現在1.4.2）、Firefox
+- Python 3.12以降、`.bun-version` 指定のBun（現在1.5.0）、Firefox
 - OpenCode Goを契約しているアカウント
 - 初回のファームウェア書き込みに使うPlatformIOとesptool
 
